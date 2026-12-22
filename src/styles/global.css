@@ -1216,7 +1216,7 @@ body.home main {
 .canva-home {
   position: relative;
   width: 100%;
-  aspect-ratio: 4269 / 2400;
+  aspect-ratio: 1366 / 1536;
   margin: 0;
   background-color: #f96a67;
   background-size: 100% 100%;
@@ -1247,47 +1247,35 @@ body.home main {
   background: #f3efea;
   color: #3b8a92;
 }
-/* limited to blue nav text areas on p1 (2134x1200) */
-.canva-hotspot-about { left: 21.18%; top: 4.25%; width: 8.43%; height: 4.0%; }
-.canva-hotspot-projects { left: 32.15%; top: 4.25%; width: 8.43%; height: 4.0%; }
-.canva-hotspot-contact { left: 43.06%; top: 4.25%; width: 8.43%; height: 4.0%; }
+/* limited to blue nav text areas on the static design */
+.canva-hotspot-about { left: 21.23%; top: 2.02%; width: 8.42%; height: 2.15%; }
+.canva-hotspot-projects { left: 32.21%; top: 2.02%; width: 8.35%; height: 2.15%; }
+.canva-hotspot-contact { left: 43.12%; top: 2.02%; width: 8.42%; height: 2.15%; }
 
-/* ---------- Home about (scroll section) ---------- */
-.about-hero {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 4269 / 2400;
-  margin: 0;
-  background-color: #f96a67;
-  background-size: 100% 100%;
-  background-position: center;
-  background-repeat: no-repeat;
-  overflow: hidden;
-}
 .about-hero-content {
   position: absolute;
-  top: 14%;
-  right: 5.5%;
-  width: 40%;
+  top: 56%;
+  right: 4.5%;
+  width: 43%;
   color: #fbf6ef;
   font-family: 'Fredoka', var(--font-clean), sans-serif;
+  line-height: 1.5;
 }
 .about-kicker {
-  margin: 0 0 0.9rem;
-  font-size: clamp(1.4rem, 2.6vw, 2.4rem);
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.2rem, 2.3vw, 2.2rem);
   font-weight: 600;
   color: #fff7f2;
-  letter-spacing: 0.01em;
 }
 .about-hero-content p {
-  margin: 0 0 1rem;
-  font-size: clamp(0.82rem, 1.35vw, 1.15rem);
-  line-height: 1.75;
+  margin: 0 0 0.9rem;
+  font-size: clamp(0.75rem, 1.25vw, 1.1rem);
+  line-height: 1.65;
   font-weight: 400;
 }
 .about-edu-label {
-  margin: 1.1rem 0 0.35rem !important;
-  font-size: clamp(1.1rem, 1.9vw, 1.7rem) !important;
+  margin: 1rem 0 0.3rem !important;
+  font-size: clamp(1rem, 1.8vw, 1.6rem) !important;
   font-weight: 600 !important;
   color: #fff7f2;
 }
@@ -1296,27 +1284,24 @@ body.home main {
 }
 .about-edu-note {
   display: block;
-  margin-top: 0.35rem;
+  margin-top: 0.3rem;
   font-style: italic;
   opacity: 0.95;
 }
-@media (max-width: 900px) {
-  .about-hero-content {
-    top: 10%;
-    right: 4%;
-    width: 52%;
-  }
-}
 @media (max-width: 700px) {
-  .about-hero { padding-bottom: 1rem; }
   .about-hero-content {
-    position: relative;
-    top: auto;
-    right: auto;
-    width: auto;
-    padding: 1.2rem 1.25rem 0.5rem;
-    background: #f96a67;
+    top: 55%;
+    right: 3%;
+    width: 50%;
   }
+  .about-hero-content p {
+    font-size: 0.62rem;
+    line-height: 1.45;
+    margin-bottom: 0.5rem;
+  }
+  .about-kicker { font-size: 0.95rem; margin-bottom: 0.4rem; }
+  .about-edu-label { font-size: 0.85rem !important; margin-top: 0.5rem !important; }
+  .canva-hotspot { font-size: 0.7rem; }
 }
 
 .home-social {

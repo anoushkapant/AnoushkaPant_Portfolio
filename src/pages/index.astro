@@ -10,20 +10,14 @@ import { withBase } from '../lib/paths';
 >
   <section
     class="canva-home"
+    id="about"
     aria-label="Home"
-    style={`background-image: url('${withBase('/uploads/design/canva-home-p1.png')}')`}
+    style={`background-image: url('${withBase('/uploads/design/canva-home.jpg')}')`}
   >
     <a class="canva-hotspot canva-hotspot-about" href="#about">About</a>
     <a class="canva-hotspot canva-hotspot-projects" href={withBase('/projects')}>Projects</a>
     <a class="canva-hotspot canva-hotspot-contact" href={withBase('/contact')}>Contact</a>
-  </section>
 
-  <section
-    class="about-hero"
-    id="about"
-    aria-label="About"
-    style={`background-image: url('${withBase('/uploads/design/canva-home-p2.png')}')`}
-  >
     <div class="about-hero-content">
       <p class="about-kicker">about me</p>
       <p>
