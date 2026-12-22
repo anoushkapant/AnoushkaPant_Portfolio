@@ -1254,6 +1254,7 @@ body.home main {
 
 .about-hero-content {
   position: absolute;
+  scroll-margin-top: 2rem;
   top: 56%;
   right: 4.5%;
   width: 43%;
