@@ -1252,6 +1252,32 @@ body.home main {
 .canva-hotspot-projects { left: 32.21%; top: 2.02%; width: 8.35%; height: 2.15%; }
 .canva-hotspot-contact { left: 43.12%; top: 2.02%; width: 8.42%; height: 2.15%; }
 
+.home-intro {
+  position: absolute;
+  top: 13%;
+  left: 7%;
+  z-index: 1;
+  color: #fff7f2;
+  font-family: 'Fredoka', var(--font-clean), sans-serif;
+  line-height: 1.05;
+}
+.home-hello {
+  margin: 0 0 0.15rem;
+  font-size: clamp(0.85rem, 1.4vw, 1.25rem);
+  font-weight: 500;
+}
+.home-name {
+  margin: 0;
+  font-size: calc(clamp(0.85rem, 1.4vw, 1.25rem) * 8);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .home-intro { top: 12%; left: 6%; }
+  .home-name { font-size: calc(0.85rem * 8); }
+}
+
 .about-hero-content {
   position: absolute;
   scroll-margin-top: 2rem;
@@ -1264,8 +1290,8 @@ body.home main {
 }
 .about-kicker {
   margin: 0 0 0.8rem;
-  font-size: clamp(calc(1.2rem + 4px), calc(2.3vw + 4px), calc(2.2rem + 4px));
-  font-weight: 700;
+  font-size: clamp(calc(1rem + 4px), calc(1.8vw + 4px), calc(1.6rem + 4px)) !important;
+  font-weight: 700 !important;
   color: #fff7f2;
 }
 .about-hero-content p {
@@ -1300,7 +1326,7 @@ body.home main {
     line-height: 1.45;
     margin-bottom: 0.5rem;
   }
-  .about-kicker { font-size: calc(0.95rem + 4px); margin-bottom: 0.4rem; font-weight: 700; }
+  .about-kicker { font-size: calc(0.85rem + 4px) !important; margin-bottom: 0.4rem; font-weight: 700 !important; }
   .about-edu-label { font-size: calc(0.85rem + 4px) !important; margin-top: 0.5rem !important; font-weight: 700 !important; }
   .canva-hotspot { font-size: 0.7rem; }
 }
