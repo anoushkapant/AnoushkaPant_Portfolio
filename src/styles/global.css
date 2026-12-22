@@ -1285,6 +1285,24 @@ body.home main {
   transform: scale(1.06);
 }
 
+.home-journal-paper {
+  position: absolute;
+  top: 6%;
+  left: 4%;
+  width: 54%;
+  height: 34%;
+  background-color: rgba(255, 250, 245, 0.9);
+  background-image:
+    repeating-linear-gradient(to bottom, transparent 0 1.85vw, rgba(74, 154, 162, 0.16) 1.85vw calc(1.85vw + 1px)),
+    linear-gradient(90deg, transparent 3.2vw, rgba(232, 106, 102, 0.25) 3.2vw calc(3.2vw + 2px), transparent calc(3.2vw + 2px));
+  border: 1px solid rgba(47, 52, 51, 0.08);
+  border-radius: 0.2vw;
+  box-shadow: 0 0.4vw 1.2vw rgba(47, 52, 51, 0.12);
+  transform: rotate(-1.2deg);
+  z-index: 0;
+  pointer-events: none;
+}
+
 .home-decor-left {
   position: absolute;
   top: 5.5%;
