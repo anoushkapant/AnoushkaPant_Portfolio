@@ -1242,7 +1242,7 @@ body.home main {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 4px;
+  border-radius: 999px;
   text-decoration: none;
   background: #fbf6ef;
   z-index: 2;
