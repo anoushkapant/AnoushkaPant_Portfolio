@@ -1275,7 +1275,7 @@ body.home main {
   display: inline-block;
   transform-origin: left center;
   transition: transform 0.2s ease;
-  -webkit-text-stroke: 0.18vw #4a9aa2;
+  -webkit-text-stroke: 0.32vw #4a9aa2;
   paint-order: stroke fill;
 }
 .home-name:hover {
@@ -1284,7 +1284,7 @@ body.home main {
 
 .home-decor-left {
   position: absolute;
-  top: 0.8%;
+  top: 6%;
   left: 0.8%;
   width: clamp(90px, 14vw, 220px);
   height: auto;
