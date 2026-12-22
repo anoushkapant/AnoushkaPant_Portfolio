@@ -1275,6 +1275,8 @@ body.home main {
   display: inline-block;
   transform-origin: left center;
   transition: transform 0.2s ease;
+  -webkit-text-stroke: 0.18vw #4a9aa2;
+  paint-order: stroke fill;
 }
 .home-name:hover {
   transform: scale(1.06);
