@@ -1398,6 +1398,7 @@ body.home main {
 .home-details {
   background: var(--paper);
   padding: 1.5rem clamp(1rem, 4vw, 3rem) 2rem;
+  border-top: 3px dotted rgba(232, 106, 102, 0.75);
 }
 .home-details .skills-wrap,
 .home-details .experience {
@@ -1417,6 +1418,18 @@ body.home main {
 .home-details .skill-box li,
 .home-details .exp-card li {
   font-family: 'Fredoka', var(--font-clean), sans-serif;
+}
+
+.home-section-divider {
+  max-width: 1100px;
+  margin: 1.8rem auto;
+  border: 0;
+  border-top: 3px dotted rgba(232, 106, 102, 0.75);
+}
+.home-details .skills-wrap {
+  padding-bottom: 0.5rem;
+  border-bottom: 3px dotted rgba(232, 106, 102, 0.75);
+  margin-bottom: 1.5rem;
 }
 
 body.home .projects-divider,
