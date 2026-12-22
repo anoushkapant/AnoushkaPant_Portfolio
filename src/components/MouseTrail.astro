@@ -1,0 +1,31 @@
+---
+---
+
+<div class="mouse-trail" aria-hidden="true"></div>
+
+<script>
+  const trail = document.querySelector<HTMLElement>('.mouse-trail');
+  if (trail && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let lastX = 0;
+    let lastY = 0;
+    let index = 0;
+
+    window.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const dx = e.clientX - lastX;
+      const dy = e.clientY - lastY;
+      if (Math.hypot(dx, dy) < 22) return;
+      lastX = e.clientX;
+      lastY = e.clientY;
+
+      const dot = document.createElement('span');
+      const blue = index++ % 2 === 0;
+      dot.className = `mouse-trail-btn ${blue ? 'blue' : 'red'}`;
+      dot.style.left = `${e.clientX}px`;
+      dot.style.top = `${e.clientY}px`;
+      dot.style.setProperty('--tilt', `${(Math.random() * 40 - 20).toFixed(1)}deg`);
+      trail.appendChild(dot);
+      dot.addEventListener('animationend', () => dot.remove(), { once: true });
+    });
+  }
+</script>

@@ -1,6 +1,7 @@
 ---
 import '~/styles/global.css';
 import Glitter from '~/components/Glitter.astro';
+import MouseTrail from '~/components/MouseTrail.astro';
 import { withBase } from '~/lib/paths';
 import type { Props } from 'astro';
 
@@ -49,6 +50,7 @@ const bodyClass = [clean ? 'clean' : null, typewriter ? 'typewriter' : null, hom
   <body class:list={bodyClass}>
     <a class="skip-link" href="#main">Skip to content</a>
     <Glitter />
+    <MouseTrail />
     {!home && (
       <header class="site-nav">
         <a class="brand" href={withBase('/')}>
