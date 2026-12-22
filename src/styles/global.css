@@ -1,38 +1,38 @@
 :root {
   color-scheme: light;
-  --paper: #f6f1e3;
-  --paper-deep: #efe7d2;
-  --paper-card: #fefdf8;
-  --paper-notes: #fbf7ec;
-  --ink: #2d2a26;
-  --ink-soft: #6b635a;
-  --ink-faint: rgba(45, 42, 38, 0.35);
-  --accent: #e07a5f;
-  --accent-2: #3d6b6b;
-  --accent-3: #d9a441;
-  --accent-soft: rgba(224, 122, 95, 0.18);
-  --tape: rgba(233, 196, 106, 0.55);
-  --shadow: 0 6px 18px rgba(45, 42, 38, 0.18);
-  --shadow-hover: 0 14px 30px rgba(45, 42, 38, 0.28);
-  --sticker-shadow: 0 3px 3px rgba(45, 42, 38, 0.22);
-  --icon-shadow: 0 2px 2px rgba(45, 42, 38, 0.18);
-  --dot: rgba(45, 42, 38, 0.05);
-  --dot-soft: rgba(45, 42, 38, 0.04);
-  --dot-strong: rgba(45, 42, 38, 0.07);
-  --line: rgba(45, 42, 38, 0.2);
-  --line-faint: rgba(45, 42, 38, 0.15);
-  --line-soft: rgba(45, 42, 38, 0.25);
-  --line-strong: rgba(45, 42, 38, 0.7);
-  --rule: rgba(61, 107, 107, 0.14);
-  --rule-strong: rgba(61, 107, 107, 0.16);
-  --rule-link: rgba(61, 107, 107, 0.4);
-  --underline: rgba(226, 124, 130, 0.45);
+  --paper: #fbf6ef;
+  --paper-deep: #f2e9df;
+  --paper-card: #fffaf6;
+  --paper-notes: #fff8f2;
+  --ink: #2f3433;
+  --ink-soft: #67635f;
+  --ink-faint: rgba(47, 52, 51, 0.35);
+  --accent: #e86a66;
+  --accent-2: #4a9aa2;
+  --accent-3: #f2c46d;
+  --accent-soft: rgba(232, 106, 102, 0.16);
+  --tape: rgba(255, 226, 190, 0.62);
+  --shadow: 0 6px 18px rgba(47, 52, 51, 0.14);
+  --shadow-hover: 0 14px 30px rgba(47, 52, 51, 0.22);
+  --sticker-shadow: 0 3px 3px rgba(47, 52, 51, 0.2);
+  --icon-shadow: 0 2px 2px rgba(47, 52, 51, 0.18);
+  --dot: rgba(74, 154, 162, 0.06);
+  --dot-soft: rgba(232, 106, 102, 0.04);
+  --dot-strong: rgba(74, 154, 162, 0.1);
+  --line: rgba(47, 52, 51, 0.18);
+  --line-faint: rgba(47, 52, 51, 0.12);
+  --line-soft: rgba(47, 52, 51, 0.22);
+  --line-strong: rgba(47, 52, 51, 0.7);
+  --rule: rgba(74, 154, 162, 0.16);
+  --rule-strong: rgba(74, 154, 162, 0.22);
+  --rule-link: rgba(74, 154, 162, 0.45);
+  --underline: rgba(232, 106, 102, 0.45);
   --detail-ink: #3a3632;
-  --code-bg: rgba(45, 42, 38, 0.08);
+  --code-bg: rgba(74, 154, 162, 0.08);
   --pdf-bg: #ffffff;
-  --skill-bg: rgba(255, 255, 255, 0.62);
-  --exp-bg: rgba(254, 253, 248, 0.6);
-  --tray-bg: rgba(246, 241, 227, 0.92);
+  --skill-bg: rgba(255, 255, 255, 0.7);
+  --exp-bg: rgba(255, 250, 246, 0.72);
+  --tray-bg: rgba(251, 246, 239, 0.94);
   --font-hand: 'Shantell Sans', 'Caveat', cursive;
   --font-caption: 'Caveat', cursive;
   --font-type: 'Special Elite', 'Courier Prime', monospace;
@@ -1230,21 +1230,21 @@ body.home main {
 .canva-hotspot {
   position: absolute;
   display: block;
-  top: 1.5%;
-  height: 8%;
-  border-radius: 8px;
+  border-radius: 2px;
   text-decoration: none;
   background: transparent;
+  z-index: 2;
 }
 .canva-hotspot:hover,
 .canva-hotspot:focus-visible {
-  outline: 3px solid rgba(255, 250, 245, 0.9);
+  outline: 2px solid rgba(74, 167, 174, 0.95);
   outline-offset: 2px;
-  background: rgba(255, 250, 245, 0.08);
+  background: rgba(74, 167, 174, 0.08);
 }
-.canva-hotspot-about { left: 21.5%; width: 8.5%; }
-.canva-hotspot-projects { left: 31.5%; width: 10.5%; }
-.canva-hotspot-contact { left: 43%; width: 9.5%; }
+/* limited to the blue nav text areas in the Canva design */
+.canva-hotspot-about { left: 21.3%; top: 4.56%; width: 8.42%; height: 3.5%; }
+.canva-hotspot-projects { left: 32.21%; top: 4.56%; width: 8.42%; height: 3.35%; }
+.canva-hotspot-contact { left: 43.12%; top: 4.69%; width: 8.49%; height: 3.25%; }
 
 body.home .projects-divider,
 body.home .section-heading,
@@ -1258,7 +1258,3 @@ body.home .featured-section {
   padding-right: clamp(1rem, 4vw, 3rem);
 }
 body.home .project-grid { justify-items: center; }
-
-@media (max-width: 700px) {
-  .canva-hotspot { top: 1%; height: 9%; }
-}
