@@ -33,12 +33,12 @@
   --skill-bg: rgba(255, 255, 255, 0.7);
   --exp-bg: rgba(255, 250, 246, 0.72);
   --tray-bg: rgba(251, 246, 239, 0.94);
-  --font-hand: 'Shantell Sans', 'Caveat', cursive;
-  --font-caption: 'Caveat', cursive;
-  --font-type: 'Special Elite', 'Courier Prime', monospace;
-  --font-beth: 'Beth Ellen', 'Shantell Sans', cursive;
-  --font-alice: 'Alice', Georgia, serif;
-  --font-clean: 'Inter', system-ui, sans-serif;
+  --font-hand: 'Fredoka', system-ui, sans-serif;
+  --font-caption: 'Fredoka', system-ui, sans-serif;
+  --font-type: 'Fredoka', system-ui, sans-serif;
+  --font-beth: 'Fredoka', system-ui, sans-serif;
+  --font-alice: 'Fredoka', system-ui, sans-serif;
+  --font-clean: 'Fredoka', system-ui, sans-serif;
   --radius: 14px;
 }
 
@@ -478,14 +478,10 @@ body.home main {
 }
 
 /* ---------- typewriter pages ---------- */
-body.typewriter .page-intro p {
-  font-family: var(--font-type);
-}
-body.typewriter .about-grid > div > p {
-  font-family: var(--font-type);
-}
+body.typewriter .page-intro p,
+body.typewriter .about-grid > div > p,
 body.typewriter .skill-box li {
-  font-family: var(--font-type);
+  font-family: var(--font-clean);
 }
 
 /* ---------- page intro ---------- */
