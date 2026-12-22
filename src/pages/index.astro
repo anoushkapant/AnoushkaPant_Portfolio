@@ -11,36 +11,6 @@ const rest = await getNonFeatured();
 
 const pastel = ['#f9d5d3', '#d9e8d5', '#f7e6c4', '#d5e4f0', '#ecd9e8', '#d5ecec', '#f2dcd1'];
 
-const leftCol = [
-  '/uploads/stickers/sticker1-cat.png',
-  '/uploads/stickers/sticker3-flower.png',
-  '/uploads/stickers/sticker8-strawberry.png',
-  '/uploads/stickers/sticker5-catbread.png',
-  '/uploads/stickers/sticker4-star.png',
-  '/uploads/stickers/sticker6-flower-pink.png',
-  '/uploads/stickers/sticker2-cat.png',
-  '/uploads/stickers/sticker7-star-button.png',
-  '/uploads/stickers/sticker5-catbread.png',
-  '/uploads/stickers/sticker8-strawberry.png',
-  '/uploads/stickers/sticker1-cat.png',
-  '/uploads/stickers/sticker3-flower.png',
-];
-
-const rightCol = [
-  '/uploads/stickers/sticker4-star.png',
-  '/uploads/stickers/sticker2-cat.png',
-  '/uploads/stickers/sticker7-star-button.png',
-  '/uploads/stickers/sticker6-flower-pink.png',
-  '/uploads/stickers/sticker5-catbread.png',
-  '/uploads/stickers/sticker1-cat.png',
-  '/uploads/stickers/sticker8-strawberry.png',
-  '/uploads/stickers/sticker3-flower.png',
-  '/uploads/stickers/sticker7-star-button.png',
-  '/uploads/stickers/sticker6-flower-pink.png',
-  '/uploads/stickers/sticker2-cat.png',
-  '/uploads/stickers/sticker4-star.png',
-];
-
 const pastelIcons = [
   '/uploads/stickers/sticker1-cat.png',
   '/uploads/stickers/sticker2-cat.png',
@@ -56,47 +26,19 @@ let iconIndex = 0;
 <Base
   title="Anoushka — Portfolio"
   description="Anoushka — a Computer Science student at the Hong Kong Polytechnic University."
-  typewriter
   home
 >
-  <div class="home-top">
-    <div class="sticker-border" aria-hidden="true">
-      <div class="sticker-col col-left">
-        {leftCol.map((src) => (
-          <img src={withBase(src)} alt="" loading="lazy" />
-        ))}
-      </div>
-      <div class="sticker-col col-right">
-        {rightCol.map((src) => (
-          <img src={withBase(src)} alt="" loading="lazy" />
-        ))}
-      </div>
-    </div>
-
-    <section class="hero">
-    <div class="hero-text">
-      <h1>Hi I am <span>Anoushka</span></h1>
-      <p>
-        a Computer Science student at the Hong Kong Polytechnic University<br />
-        just a potato who like to draw and code
-      </p>
-      <p class="hero-note">
-        <a href={withBase('/#work')}>scroll to see my projects ↓</a>
-      </p>
-    </div>
-
-    <div class="hero-sticker">
-      <span class="tape" data-pos="top-center"></span>
-      <div class="hero-photo">
-        <div class="hero-photo-fallback">your photo ✶</div>
-        <img
-          src={withBase('/uploads/photos/portrait.jpg')}
-          alt="Anoushka"
-          loading="lazy"
-          onerror="this.remove()"
-        />
-      </div>
-    </div>
+  <section class="canva-home" aria-label="Home">
+    <img
+      class="canva-home-img"
+      src={withBase('/uploads/design/canva-home.png')}
+      alt="Hello, I am Anoushka — a Computer Science student at the Hong Kong Polytechnic University, just a potato who likes to draw and code."
+      loading="eager"
+      decoding="async"
+    />
+    <a class="canva-hotspot canva-hotspot-about" href={withBase('/about')} aria-label="About"></a>
+    <a class="canva-hotspot canva-hotspot-projects" href={withBase('/#work')} aria-label="Projects"></a>
+    <a class="canva-hotspot canva-hotspot-contact" href={withBase('/contact')} aria-label="Contact"></a>
   </section>
 
   {
@@ -116,7 +58,6 @@ let iconIndex = 0;
       </section>
     )
   }
-  </div>
 
   <div class="projects-divider" aria-hidden="true"></div>
   <h2 class="section-heading" id="work" style="margin-top: 0;">projects</h2>
@@ -150,11 +91,5 @@ let iconIndex = 0;
         );
       })
     }
-  </section>
-
-  <section class="fun-hero" style="margin-top: 1rem;">
-    <p>
-      psst — the <a href={withBase('/fun')} style="font-family: var(--font-caption); font-size: 1.35rem;">sticker wall</a> is open. leave a sticker on your way out.
-    </p>
   </section>
 </Base>

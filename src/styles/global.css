@@ -1208,3 +1208,57 @@ body.typewriter .exp-card h3 {
     gap: 0;
   }
 }
+
+
+/* ---------- Static Canva home ---------- */
+body.home main {
+  max-width: none;
+  padding: 0 0 2rem;
+}
+.canva-home {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  background: #f96a67;
+  line-height: 0;
+}
+.canva-home-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.canva-hotspot {
+  position: absolute;
+  display: block;
+  top: 1.5%;
+  height: 8%;
+  border-radius: 8px;
+  text-decoration: none;
+  background: transparent;
+}
+.canva-hotspot:hover,
+.canva-hotspot:focus-visible {
+  outline: 3px solid rgba(255, 250, 245, 0.9);
+  outline-offset: 2px;
+  background: rgba(255, 250, 245, 0.08);
+}
+.canva-hotspot-about { left: 21.5%; width: 8.5%; }
+.canva-hotspot-projects { left: 31.5%; width: 10.5%; }
+.canva-hotspot-contact { left: 43%; width: 9.5%; }
+
+body.home .projects-divider,
+body.home .section-heading,
+body.home .filter-bar,
+body.home .project-grid,
+body.home .featured-section {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 4vw, 3rem);
+  padding-right: clamp(1rem, 4vw, 3rem);
+}
+body.home .project-grid { justify-items: center; }
+
+@media (max-width: 700px) {
+  .canva-hotspot { top: 1%; height: 9%; }
+}
