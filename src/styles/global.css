@@ -1263,15 +1263,20 @@ body.home main {
 }
 .home-hello {
   margin: 0 0 0.15rem;
-  font-size: calc(clamp(1rem, 2.6vw, 2.4rem) * 3);
+  font-size: calc(clamp(0.85rem, 1.4vw, 1.25rem) * 3);
   font-weight: 500;
 }
 .home-name {
   margin: 0;
-  font-size: calc(clamp(1rem, 2.6vw, 2.4rem) * 5);
+  font-size: calc(clamp(0.85rem, 1.4vw, 1.25rem) * 5);
   font-weight: 700;
   letter-spacing: -0.02em;
   white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .home-intro { top: 12%; left: 6%; }
+  .home-hello { font-size: calc(0.85rem * 3); }
+  .home-name { font-size: calc(0.85rem * 5); }
 }
 
 .about-hero-content {
