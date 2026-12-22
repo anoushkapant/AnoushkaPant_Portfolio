@@ -1287,7 +1287,7 @@ body.home main {
 
 .home-decor-left {
   position: absolute;
-  top: 6%;
+  top: 5.5%;
   left: 0.8%;
   width: clamp(90px, 14vw, 220px);
   height: auto;
