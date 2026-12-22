@@ -8,7 +8,7 @@ const filters = [
 ] as const;
 ---
 
-<div class="filter-bar" data-filter-bar>
+<div class="filter-bar" id="project-list" data-filter-bar>
   {
     filters.map((f, i) => (
       <button
@@ -43,6 +43,17 @@ const filters = [
         b.setAttribute('aria-pressed', String(b === btn))
       );
       apply(btn.dataset.filter);
+    });
+    document.querySelectorAll<HTMLElement>('[data-project-shortcut]').forEach((shortcut) => {
+      shortcut.addEventListener('click', () => {
+        const value = shortcut.dataset.projectShortcut;
+        const target = bar.querySelector<HTMLButtonElement>(`.filter-btn[data-filter="${value}"]`);
+        if (!target) return;
+        bar.querySelectorAll('.filter-btn').forEach((b) =>
+          b.setAttribute('aria-pressed', String(b === target))
+        );
+        apply(value);
+      });
     });
   }
 </script>
