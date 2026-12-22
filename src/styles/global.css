@@ -1277,6 +1277,9 @@ body.home main {
   transition: transform 0.2s ease;
   -webkit-text-stroke: 0.32vw #4a9aa2;
   paint-order: stroke fill;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
 }
 .home-name:hover {
   transform: scale(1.06);
