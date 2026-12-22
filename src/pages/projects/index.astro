@@ -35,54 +35,57 @@ let iconIndex = 0;
     </nav>
   </section>
 
-  {
-    featured && (
-      <section class="featured-section">
-        <div class="featured-label">★ featured work ★</div>
-        <div class="featured-card">
-          <Polaroid
-            src={featured.data.images[0]}
-            alt={featured.data.summary}
-            caption={featured.data.title}
-            tilt={1}
-            tape
-            href={`/projects/${featured.id}`}
-          />
-        </div>
-      </section>
-    )
-  }
-
-  <div class="projects-divider" aria-hidden="true"></div>
-  <FilterBar />
-
-  <section class="project-grid" aria-label="Projects">
+  <div class="projects-layout">
     {
-      rest.map((project, i) => {
-        const hasPdf = project.data.pdfs.length > 0;
-        const technical = project.data.type === 'technical';
-        const icon = technical ? pastelIcons[iconIndex++ % pastelIcons.length] : undefined;
-        return (
-          <div class="project-card" data-project-type={project.data.type}>
+      featured && (
+        <aside class="featured-section">
+          <div class="featured-label">★ featured work ★</div>
+          <div class="featured-card">
             <Polaroid
-              src={project.data.images[0]}
-              color={pastel[i % pastel.length]}
-              icon={icon}
-              alt={project.data.summary}
-              caption={project.data.title}
-              sub={undefined}
-              tilt={i % 6}
-              href={`/projects/${project.id}`}
-              tape={i % 3 === 0}
+              src={featured.data.images[0]}
+              alt={featured.data.summary}
+              caption={featured.data.title}
+              tilt={1}
+              tape
+              href={`/projects/${featured.id}`}
             />
-            {hasPdf && (
-              <div style="text-align:center; margin-top:-0.6rem;">
-                <PdfStamp url={project.data.pdfs[0]} />
-              </div>
-            )}
           </div>
-        );
-      })
+        </aside>
+      )
     }
-  </section>
+
+    <div class="projects-main">
+      <FilterBar />
+
+      <section class="project-grid" aria-label="Projects">
+        {
+          rest.map((project, i) => {
+            const hasPdf = project.data.pdfs.length > 0;
+            const technical = project.data.type === 'technical';
+            const icon = technical ? pastelIcons[iconIndex++ % pastelIcons.length] : undefined;
+            return (
+              <div class="project-card" data-project-type={project.data.type}>
+                <Polaroid
+                  src={project.data.images[0]}
+                  color={pastel[i % pastel.length]}
+                  icon={icon}
+                  alt={project.data.summary}
+                  caption={project.data.title}
+                  sub={undefined}
+                  tilt={i % 6}
+                  href={`/projects/${project.id}`}
+                  tape={i % 3 === 0}
+                />
+                {hasPdf && (
+                  <div style="text-align:center; margin-top:-0.6rem;">
+                    <PdfStamp url={project.data.pdfs[0]} />
+                  </div>
+                )}
+              </div>
+            );
+          })
+        }
+      </section>
+    </div>
+  </div>
 </Base>
