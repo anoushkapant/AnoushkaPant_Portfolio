@@ -1272,6 +1272,23 @@ body.home main {
   font-weight: 700;
   letter-spacing: -0.02em;
   white-space: nowrap;
+  display: inline-block;
+  transform-origin: left center;
+  transition: transform 0.2s ease;
+}
+.home-name:hover {
+  transform: scale(1.06);
+}
+
+.home-decor-left {
+  position: absolute;
+  top: 0.8%;
+  left: 0.8%;
+  width: clamp(90px, 14vw, 220px);
+  height: auto;
+  z-index: 2;
+  filter: drop-shadow(var(--sticker-shadow));
+  pointer-events: none;
 }
 
 .about-hero-content {
