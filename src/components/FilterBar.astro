@@ -2,6 +2,7 @@
 import { withBase } from '~/lib/paths';
 
 const filters = [
+  { value: 'all', label: 'All', icon: undefined },
   { value: 'technical', label: 'Technical', icon: '/uploads/stickers/sticker7-star-button.png' },
   { value: 'creative', label: 'Creative', icon: '/uploads/stickers/sticker3-flower.png' },
 ] as const;
@@ -14,7 +15,7 @@ const filters = [
         class="filter-btn"
         type="button"
         data-filter={f.value}
-        aria-pressed={i === 0 ? 'true' : 'false'}
+        aria-pressed={f.value === 'technical' ? 'true' : 'false'}
       >
         {f.icon && <img class="filter-icon" src={withBase(f.icon)} alt="" />}
         {f.label}
@@ -29,7 +30,7 @@ const filters = [
     const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-project-type]'));
     const apply = (value: string | undefined) => {
       for (const card of cards) {
-        const show = card.dataset.projectType === value;
+        const show = value === 'all' || card.dataset.projectType === value;
         card.hidden = !show;
       }
     };
