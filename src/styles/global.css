@@ -1289,7 +1289,7 @@ body.home main {
   position: absolute;
   top: 5.5%;
   left: 0.8%;
-  width: clamp(90px, 14vw, 220px);
+  width: 14vw;
   height: auto;
   z-index: 2;
   filter: drop-shadow(var(--sticker-shadow));
