@@ -1420,6 +1420,26 @@ body.home main {
   font-family: 'Fredoka', var(--font-clean), sans-serif;
 }
 
+.about-shortcuts {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0.2rem 0 0.9rem;
+  font-family: 'Fredoka', var(--font-clean), sans-serif;
+  font-size: 1.2vw;
+}
+.about-shortcuts a {
+  color: #fff7f2;
+  text-decoration: none;
+  border-bottom: 2px dotted rgba(255, 247, 242, 0.8);
+  padding-bottom: 0.05em;
+}
+.about-shortcuts a:hover {
+  color: #f2f8f8;
+  border-bottom-color: #f2f8f8;
+}
+
 .home-section-divider {
   max-width: 1100px;
   margin: 1.8rem auto;
