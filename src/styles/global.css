@@ -1216,14 +1216,13 @@ body.home main {
 .canva-home {
   position: relative;
   width: 100%;
+  aspect-ratio: 4269 / 2400;
   margin: 0;
-  background: #f96a67;
+  background-color: #f96a67;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
   line-height: 0;
-}
-.canva-home-img {
-  display: block;
-  width: 100%;
-  height: auto;
 }
 .canva-hotspot {
   position: absolute;
@@ -1257,14 +1256,13 @@ body.home main {
 .about-hero {
   position: relative;
   width: 100%;
+  aspect-ratio: 4269 / 2400;
   margin: 0;
-  background: #f96a67;
+  background-color: #f96a67;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
   overflow: hidden;
-}
-.about-hero-bg {
-  display: block;
-  width: 100%;
-  height: auto;
 }
 .about-hero-content {
   position: absolute;

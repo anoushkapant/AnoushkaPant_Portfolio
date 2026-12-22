@@ -8,28 +8,22 @@ import { withBase } from '../lib/paths';
   description="Anoushka — a Computer Science student at the Hong Kong Polytechnic University."
   home
 >
-  <section class="canva-home" aria-label="Home">
-    <img
-      class="canva-home-img"
-      src={withBase('/uploads/design/canva-home-p1.png')}
-      alt="Hello, I am Anoushka — a Computer Science student at the Hong Kong Polytechnic University, just a potato who likes to draw and code."
-      loading="eager"
-      decoding="async"
-    />
+  <section
+    class="canva-home"
+    aria-label="Home"
+    style={`background-image: url('${withBase('/uploads/design/canva-home-p1.png')}')`}
+  >
     <a class="canva-hotspot canva-hotspot-about" href="#about">About</a>
     <a class="canva-hotspot canva-hotspot-projects" href={withBase('/projects')}>Projects</a>
     <a class="canva-hotspot canva-hotspot-contact" href={withBase('/contact')}>Contact</a>
   </section>
 
-  <section class="about-hero" id="about" aria-label="About">
-    <img
-      class="about-hero-bg"
-      src={withBase('/uploads/design/canva-home-p2.png')}
-      alt=""
-      aria-hidden="true"
-      loading="lazy"
-      decoding="async"
-    />
+  <section
+    class="about-hero"
+    id="about"
+    aria-label="About"
+    style={`background-image: url('${withBase('/uploads/design/canva-home-p2.png')}')`}
+  >
     <div class="about-hero-content">
       <p class="about-kicker">about me</p>
       <p>
