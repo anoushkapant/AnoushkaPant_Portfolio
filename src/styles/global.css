@@ -1298,19 +1298,19 @@ body.home main {
 }
 .about-kicker {
   margin: 0 0 0.8rem;
-  font-size: clamp(calc(1rem + 4px), calc(1.8vw + 4px), calc(1.6rem + 4px)) !important;
-  font-weight: 700 !important;
+  font-size: 2.2vw;
+  font-weight: 700;
   color: #fff7f2;
 }
 .about-hero-content p {
   margin: 0 0 0.9rem;
-  font-size: clamp(0.75rem, 1.25vw, 1.1rem);
+  font-size: 1.35vw;
   line-height: 1.65;
   font-weight: 400;
 }
 .about-edu-label {
   margin: 1rem 0 0.3rem !important;
-  font-size: clamp(calc(1rem + 4px), calc(1.8vw + 4px), calc(1.6rem + 4px)) !important;
+  font-size: 2.2vw !important;
   font-weight: 700 !important;
   color: #fff7f2;
 }
@@ -1322,21 +1322,6 @@ body.home main {
   margin-top: 0.3rem;
   font-style: italic;
   opacity: 0.95;
-}
-@media (max-width: 700px) {
-  .about-hero-content {
-    top: 55%;
-    right: 3%;
-    width: 50%;
-  }
-  .about-hero-content p {
-    font-size: 0.62rem;
-    line-height: 1.45;
-    margin-bottom: 0.5rem;
-  }
-  .about-kicker { font-size: calc(0.85rem + 4px) !important; margin-bottom: 0.4rem; font-weight: 700 !important; }
-  .about-edu-label { font-size: calc(0.85rem + 4px) !important; margin-top: 0.5rem !important; font-weight: 700 !important; }
-  .canva-hotspot { font-size: 0.7rem; }
 }
 
 .home-social {
