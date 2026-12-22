@@ -31,15 +31,59 @@ let iconIndex = 0;
   <section class="canva-home" aria-label="Home">
     <img
       class="canva-home-img"
-      src={withBase('/uploads/design/canva-home.png')}
+      src={withBase('/uploads/design/canva-home-p1.png')}
       alt="Hello, I am Anoushka — a Computer Science student at the Hong Kong Polytechnic University, just a potato who likes to draw and code."
       loading="eager"
       decoding="async"
     />
-    <a class="canva-hotspot canva-hotspot-about" href={withBase('/about')} aria-label="About"></a>
-    <a class="canva-hotspot canva-hotspot-projects" href={withBase('/#work')} aria-label="Projects"></a>
-    <a class="canva-hotspot canva-hotspot-contact" href={withBase('/contact')} aria-label="Contact"></a>
+    <a class="canva-hotspot canva-hotspot-about" href="#about">About</a>
+    <a class="canva-hotspot canva-hotspot-projects" href={withBase('/#work')}>Projects</a>
+    <a class="canva-hotspot canva-hotspot-contact" href={withBase('/contact')}>Contact</a>
   </section>
+
+  <section class="about-hero" id="about" aria-label="About">
+    <img
+      class="about-hero-bg"
+      src={withBase('/uploads/design/canva-home-p2.png')}
+      alt=""
+      aria-hidden="true"
+      loading="lazy"
+      decoding="async"
+    />
+    <div class="about-hero-content">
+      <p class="about-kicker">about me</p>
+      <p>
+        I&apos;m Anoushka &mdash; a Computer Science student at The Hong Kong Polytechnic
+        University, with a minor in Information Security. I make things at the
+        intersection of craft and computation: zines and illustrations on one
+        shelf, full-stack apps and machine-learning experiments on the other.
+      </p>
+      <p>
+        I care about process, details, and work that feels human &mdash; whether
+        that&apos;s a hand-painted fan piece or a React interface for real-time
+        health data.
+      </p>
+      <p class="about-edu-label">education</p>
+      <p class="about-edu">
+        B.Sc. (Hons) Computer Science, Minor in Information Security &mdash; The Hong
+        Kong Polytechnic University
+        <span class="about-edu-note">(Expected Graduation: June 2027)</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="home-social">
+    <div class="home-social-inner">
+      <div class="home-social-links">
+        <a href="https://github.com/anoushkapant" target="_blank" rel="noopener">github</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.instagram.com/artopotatoo/?hl=en" target="_blank" rel="noopener">instagram</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/anoushka-pant-6b2b07292" target="_blank" rel="noopener">linkedin</a>
+      </div>
+      <div class="home-social-year">anoushkapant@2026</div>
+    </div>
+  </div>
 
   {
     featured && (
