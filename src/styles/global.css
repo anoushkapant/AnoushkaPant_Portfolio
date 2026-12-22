@@ -1287,10 +1287,10 @@ body.home main {
 
 .home-journal-paper {
   position: absolute;
-  top: 6%;
-  left: 4%;
-  width: 54%;
-  height: 34%;
+  top: 12%;
+  left: 8%;
+  width: 34%;
+  height: 20%;
   background-color: rgba(255, 250, 245, 0.9);
   background-image:
     repeating-linear-gradient(to bottom, transparent 0 1.85vw, rgba(74, 154, 162, 0.16) 1.85vw calc(1.85vw + 1px)),
