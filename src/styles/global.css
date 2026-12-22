@@ -740,11 +740,14 @@ body.typewriter .skill-box li {
 .featured-card {
   display: block;
   margin: 1rem auto 0;
-  max-width: 900px;
+  max-width: 440px;
   width: 100%;
 }
 .featured-card .polaroid .polaroid-photo {
-  aspect-ratio: 21 / 9;
+  aspect-ratio: 1 / 1;
+}
+.featured-card .polaroid .polaroid-photo img {
+  object-fit: contain;
 }
 .featured-card .polaroid-caption {
   font-size: 1.5rem;
