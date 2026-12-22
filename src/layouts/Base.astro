@@ -1,7 +1,6 @@
 ---
 import '~/styles/global.css';
 import Glitter from '~/components/Glitter.astro';
-import ThemeToggle from '~/components/ThemeToggle.astro';
 import { withBase } from '~/lib/paths';
 import type { Props } from 'astro';
 
@@ -61,11 +60,9 @@ const bodyClass = [clean ? 'clean' : null, typewriter ? 'typewriter' : null, hom
           <span class="brand-name">anoushka</span>
         </a>
         <nav aria-label="Main">
-          <a href={withBase('/#work')}>home</a>
           <a href={withBase('/about')}>about</a>
+          <a href={withBase('/projects')}>projects</a>
           <a href={withBase('/contact')}>contact</a>
-          <a href={withBase('/fun')} class="nav-wall">sticker wall</a>
-          <ThemeToggle />
         </nav>
       </header>
     )}
